@@ -1,0 +1,224 @@
+
+> promptcraft-app@0.1.0 lint
+> eslint
+
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\(auth)\login\page.tsx
+  10:11  warning  'router' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  48:23  error    Unexpected any. Specify a different type     @typescript-eslint/no-explicit-any
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\(auth)\signup\page.tsx
+  61:23  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\(protected)\assignments\page.tsx
+  201:9  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\(protected)\assignments\page.tsx:201:9
+  199 |
+  200 |     useEffect(() => {
+> 201 |         setMounted(true);
+      |         ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  202 |     }, []);
+  203 |
+  204 |     if (!mounted) {  react-hooks/set-state-in-effect
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\(protected)\dashboard\page.tsx
+  29:9  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\(protected)\dashboard\page.tsx:29:9
+  27 |
+  28 |     useEffect(() => {
+> 29 |         setMounted(true);
+     |         ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  30 |         const auth = getFirebaseAuth();
+  31 |         const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
+  32 |             setUser(currentUser);  react-hooks/set-state-in-effect
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\(protected)\debugger\page.tsx
+  6:54  warning  'CardContent' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\(protected)\modules\page.tsx
+  378:9   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\(protected)\modules\page.tsx:378:9
+  376 |
+  377 |     useEffect(() => {
+> 378 |         setMounted(true);
+      |         ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  379 |     }, []);
+  380 |
+  381 |     if (!mounted) {  react-hooks/set-state-in-effect
+  447:78  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 react/no-unescaped-entities
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\(protected)\vault\page.tsx
+    4:10  warning  'IconVault' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+  510:9   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\(protected)\vault\page.tsx:510:9
+  508 |
+  509 |     useEffect(() => {
+> 510 |         setMounted(true);
+      |         ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  511 |     }, []);
+  512 |
+  513 |     const copyToClipboard = (text: string) => {  react-hooks/set-state-in-effect
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\page.tsx
+   34:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\page.tsx:34:5
+  32 |
+  33 |   useEffect(() => {
+> 34 |     setMounted(true);
+     |     ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  35 |     const auth = getFirebaseAuth();
+  36 |     const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
+  37 |       setUser(currentUser);          react-hooks/set-state-in-effect
+  172:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\page.tsx:172:5
+  170 |
+  171 |   useEffect(() => {
+> 172 |     setMounted(true);
+      |     ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  173 |   }, []);
+  174 |
+  175 |   if (!mounted) {                                                                                                          react-hooks/set-state-in-effect
+  277:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\page.tsx:277:5
+  275 |
+  276 |   useEffect(() => {
+> 277 |     setMounted(true);
+      |     ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  278 |     const auth = getFirebaseAuth();
+  279 |     const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
+  280 |       setUser(currentUser);  react-hooks/set-state-in-effect
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\test\page.tsx
+  22:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\Promptcraft 2.0\promptcraft-app\src\app\test\page.tsx:22:13
+  20 |
+  21 |         if (config.apiKey && config.authDomain && config.projectId) {
+> 22 |             setStatus(`✅ Firebase Config Found:\n- API Key: ${config.apiKey.substring(0, 10)}...\n- Auth Domain: ${config.authDomain}\n- Project ID: ${config.projectId}`);
+     |             ^^^^^^^^^ Avoid calling setState() directly within an effect
+  23 |         } else {
+  24 |             setStatus(`❌ Missing Firebase Config:\n- API Key: ${config.apiKey ? 'OK' : 'MISSING'}\n- Auth Domain: ${config.authDomain ? 'OK' : 'MISSING'}\n- Project ID: ${config.projectId ? 'OK' : 'MISSING'}`);
+  25 |         }  react-hooks/set-state-in-effect
+  51:25  error  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     @typescript-eslint/no-explicit-any
+  79:25  error  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     @typescript-eslint/no-explicit-any
+
+D:\Promptcraft 2.0\promptcraft-app\src\components\3d\Background3D.tsx
+  17:30  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+D:\Promptcraft 2.0\promptcraft-app\src\components\3d\Background3D.tsx:17:30
+  15 |         for (let i = 0; i < count; i++) {
+  16 |             const i3 = i * 3;
+> 17 |             positions[i3] = (Math.random() - 0.5) * 20;
+     |                              ^^^^^^^^^^^^^ Cannot call impure function
+  18 |             positions[i3 + 1] = (Math.random() - 0.5) * 20;
+  19 |             positions[i3 + 2] = (Math.random() - 0.5) * 20;
+  20 |         }  react-hooks/purity
+  18:34  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+D:\Promptcraft 2.0\promptcraft-app\src\components\3d\Background3D.tsx:18:34
+  16 |             const i3 = i * 3;
+  17 |             positions[i3] = (Math.random() - 0.5) * 20;
+> 18 |             positions[i3 + 1] = (Math.random() - 0.5) * 20;
+     |                                  ^^^^^^^^^^^^^ Cannot call impure function
+  19 |             positions[i3 + 2] = (Math.random() - 0.5) * 20;
+  20 |         }
+  21 |                                        react-hooks/purity
+  19:34  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+D:\Promptcraft 2.0\promptcraft-app\src\components\3d\Background3D.tsx:19:34
+  17 |             positions[i3] = (Math.random() - 0.5) * 20;
+  18 |             positions[i3 + 1] = (Math.random() - 0.5) * 20;
+> 19 |             positions[i3 + 2] = (Math.random() - 0.5) * 20;
+     |                                  ^^^^^^^^^^^^^ Cannot call impure function
+  20 |         }
+  21 |
+  22 |         return positions;                                            react-hooks/purity
+
+D:\Promptcraft 2.0\promptcraft-app\src\components\ui\Icons.tsx
+   12:7  warning  'defaultProps' is assigned a value but never used               @typescript-eslint/no-unused-vars
+  389:1  warning  Assign object to a variable before exporting as module default  import/no-anonymous-default-export
+
+D:\Promptcraft 2.0\promptcraft-app\src\components\ui\MonacoWrapper.tsx
+  43:9  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\Promptcraft 2.0\promptcraft-app\src\components\ui\MonacoWrapper.tsx:43:9
+  41 |
+  42 |     useEffect(() => {
+> 43 |         setMounted(true);
+     |         ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  44 |     }, []);
+  45 |
+  46 |     // Auto-resize based on content  react-hooks/set-state-in-effect
+
+D:\Promptcraft 2.0\promptcraft-app\src\lib\rules\evaluator.ts
+  178:11  warning  'hasQuestion' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+✖ 23 problems (17 errors, 6 warnings)
+
